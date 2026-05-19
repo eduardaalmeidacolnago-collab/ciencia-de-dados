@@ -1,0 +1,6 @@
+Timestamp,Nivel,Mensagem
+2026-05-19 08:00,INFO,Sistema iniciado
+2026-05-19 08:30,WARNING,Uso elevado de memoria
+2026-05-19 09:00,CRITICAL,Falha no banco de dados
+2026-05-19 09:20,INFO,Backup concluido
+2026-05-19 10:00,CRITICAL,Servidor fora do ar

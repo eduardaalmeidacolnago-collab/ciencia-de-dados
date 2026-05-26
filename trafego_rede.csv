@@ -1,6 +1,14 @@
+<<<<<<< HEAD
 Servidor,Consumo_GB
 Servidor1,120
 Servidor2,200
 Servidor3,150
 Servidor4,300
+=======
+Servidor,Consumo_GB
+Servidor1,120
+Servidor2,200
+Servidor3,150
+Servidor4,300
+>>>>>>> 75d08bf2915e7f473a6634b296b2fc5b03c0f619
 Servidor5,180
